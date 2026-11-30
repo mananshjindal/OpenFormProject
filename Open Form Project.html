@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Can Artificial Intelligence Give Back What It Is Taking From the
+      Environment? | Open Form Project
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #121212;
+        --muted: #5a5a5a;
+        --rule: #dfdfdf;
+        --accent: #326891;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: light;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+        font-size: 1.25rem;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      figure.meme {
+        margin: 2rem 0;
+      }
+      figure.meme img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+      }
+      figure.meme figcaption {
+        font-family: "Libre Franklin", Arial, sans-serif;
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-top: 0.5rem;
+      }
+      .masthead {
+        text-align: center;
+        padding: 2rem 1rem 1.1rem;
+        border-bottom: 1px solid var(--ink);
+        margin: 0 auto;
+        max-width: 1100px;
+      }
+      .masthead a {
+        color: inherit;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: clamp(1.8rem, 5vw, 2.8rem);
+        letter-spacing: 0.01em;
+      }
+      .masthead + .rule {
+        max-width: 1100px;
+        margin: 3px auto 0;
+        border-top: 1px solid var(--ink);
+      }
+      article {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 0 1.25rem 5rem;
+      }
+      header.head {
+        padding: 3.2rem 0 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2.2rem, 6.2vw, 3.4rem);
+        line-height: 1.1;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        margin: 0 0 1.2rem;
+      }
+      .dek {
+        font-size: 1.35rem;
+        line-height: 1.45;
+        color: var(--muted);
+        margin: 0 0 1.6rem;
+        font-style: italic;
+      }
+      .byline {
+        font-family: "Libre Franklin", Arial, sans-serif;
+        font-size: 0.85rem;
+        color: var(--muted);
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        padding: 0.8rem 0;
+        display: flex;
+        gap: 1.2rem;
+        flex-wrap: wrap;
+      }
+      .byline strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      h2 {
+        font-size: 1.75rem;
+        line-height: 1.25;
+        font-weight: 700;
+        margin: 3rem 0 1rem;
+      }
+      p {
+        margin: 0 0 1.4rem;
+      }
+      .lede::first-letter {
+        float: left;
+        font-size: 4.6rem;
+        line-height: 0.82;
+        font-weight: 700;
+        padding: 0.35rem 0.6rem 0 0;
+      }
+      .standalone {
+        font-size: clamp(1.9rem, 5vw, 2.6rem);
+        line-height: 1.15;
+        font-weight: 700;
+        margin: 2.4rem 0;
+        letter-spacing: -0.01em;
+      }
+      .stat {
+        font-family: "Libre Franklin", Arial, sans-serif;
+        display: flex;
+        gap: 2rem;
+        flex-wrap: wrap;
+        border-top: 1px solid var(--ink);
+        border-bottom: 1px solid var(--rule);
+        padding: 1.2rem 0;
+        margin: 2.2rem 0;
+      }
+      .stat div {
+        flex: 1 1 180px;
+      }
+      .stat b {
+        display: block;
+        font-size: 2.1rem;
+        line-height: 1.1;
+        font-weight: 600;
+      }
+      .stat span {
+        font-size: 0.85rem;
+        color: var(--muted);
+        line-height: 1.4;
+        display: block;
+        margin-top: 0.3rem;
+      }
+      cite {
+        font-style: normal;
+      }
+      footer {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 3rem;
+        border-top: 1px solid var(--rule);
+        font-family: "Libre Franklin", Arial, sans-serif;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      @media (max-width: 600px) {
+        body {
+          font-size: 1.15rem;
+        }
+        .masthead {
+          padding-top: 1.4rem;
+        }
+      }
+    </style>
+    <script
+      type="text/javascript"
+      nonce="/RXoKkfa511wz6xfAdrQxQ=="
+      src="https://731575e6-ab7f-4211-a7bb-0a85182c6b84.frame.claudeusercontent.com/kDVnPl-K5zFwpZ0BF1RQOiXbhfD9uFWLSSeUrRAgcvjaRbNo5YnqdOVGMFR-qu-6H9FtG6VVVbqWbtv8t_0EjVrwmhUnlHHGbEzw_4XIntRVsBJfjhRoaJY_DEoR_-eIdgba4hhUZiZrTFu1AjTzT3zokAxLDJY3G8g06yrs1dQay9SBNNOrM463N-l3lr6c8wTVoZrEYD8_Np2DedfBIzD1znPLJa9Ds9l_pS9O2wBkSobHNrp_YXC7H8DgmDoqn9baMCL8Ph8NbZ331pe9-Id12u3on6naqDmmE_bJoOEl2ESbcxoOyqHIYfw2ybIFbPyptqjasnBA5mlJlkRqCUDZxcU5VsNuUkn7TfQTTEHc93MoLgZOwQQ1wCEYlU_-CIflmTwU7gMJiyoPXcZPY4xtFl_GNn9CKYTi9f7QZrVDy6GGC3MeLLrPfNkhSFSCLrHbRzgjqV_wZbquDPm6imMGko57-2K1HpFHsi5AAzlSLOfdrljmcxWf1-XO-hHGVivhBSvUXJ_xZPj8FOcceO8uG2LDdU2IBP08z2VIwZwYb9meX5XH1NdOKASMN2a4TMCCYtR42ounyAqatYtPdPZukN6oVK1HMA6cKzICRhqIPik6VUKmZDTD6wofvYb3ghSqQP2HVplt-qxxaj_lDgNrzNMD7fA46qw2ym4XxqlI19SyOXSnAu4_ucH_A7pLtxLhwdl_YAm8nUL1h12cgQ"
+    ></script>
+  </head>
+  <body>
+    <div class="masthead"><a href="#top">Open Form Project</a></div>
+    <div class="rule"></div>
+
+    <article id="top">
+      <header class="head">
+        <h1>
+          Can Artificial Intelligence Give Back What It Is Taking From the
+          Environment?
+        </h1>
+        <p class="dek">
+          Are the enormous amounts of water it consumes offset by its potential
+          to save the environment?
+        </p>
+        <figure class="meme">
+          <img
+            src="AI-Climate-Change-1200x800.png"
+            alt="Image of AI burning the environment constrated with it saving the environment."
+          />
+          <figcaption>
+            Fig. 1. Sofia Latrille, AI Climate Change, from "The Hidden
+            Environmental Toll of Artificial Intelligence," 24 Jan. 2025.
+          </figcaption>
+        </figure>
+
+        <div class="byline">
+          <span>By <strong>Manansh Jindal</strong></span
+          ><span>November 19, 2026</span><span>ENGL 102 009</span>
+        </div>
+      </header>
+
+      <div>
+        <p class="lede">
+          The past year has been crazy for the growth of Artificial
+          Intelligence: from Anthropic making a rogue model, dangerous enough
+          that it was pulled back, to CEOs hanging up their leather jackets for
+          going rogue, twice. Allegedly. Considering that artificial
+          intelligence holds a major chunk of the current economic growth, and
+          everything from your toothbrush to your washing machines is being
+          powered by AI, it is worth looking at the behind-the-scenes of this
+          almost magical buzzword of technology. Specifically, are the crazy
+          amounts of water it consumes offset by its potential to save the
+          environment?
+        </p>
+      </div>
+
+      <h2>Impact of artificial intelligence on the Environment</h2>
+
+      <p>
+        Much to the writer’s dismay, artificial intelligence is not run by a
+        hamster running in a wheel. It requires data centers. Which, in turn,
+        are projected to require electricity enough to power populous nations by
+        2030. Each data center requires ram, or fast memory. The same ram which
+        is driving the price of your beloved PS5 and GTA VI through the roof.
+        The companies making ram provide it to the AI companies, who are willing
+        to burn a hole through their investors' pockets to pay crazy amounts to
+        acquire processing chips and ram. They don’t need a few gigabytes of ram
+        either. For instance, as published by Nvidia, Microsoft Azure opened a
+        data center that used 4,600 Nvidia made chips which required 16gb of ram
+        each. To put that into perspective, that is the same amount of ram as
+        83,000 PS5s. Now, they require massive amounts of energy to power, water
+        to cool it, and mining precious elements to manufacture the chips. Prima
+        facie, the impact of artificial intelligence on the planet is. Well.
+      </p>
+      <p class="standalone">Not ideal.</p>
+      <figure class="meme">
+        <img
+          src="image.png"
+          alt="Cartoon character Fry holding out a fistful of cash, with the caption Shut up and take my money"
+        />
+        <figcaption>
+          AI companies, as investors hand over the cash. Futurama, 20th Century
+          Fox Television.
+        </figcaption>
+      </figure>
+
+      <div class="stat">
+        <div>
+          <b>4,600</b
+          ><span
+            >Nvidia chips in one Microsoft Azure data center, at 16gb of ram
+            each</span
+          >
+        </div>
+        <div><b>83,000</b><span>PS5s’ worth of ram, by comparison</span></div>
+        <div>
+          <b>1,037 MW</b
+          ><span>drawn by Anthropic-Amazon’s new facility in Carlisle</span>
+        </div>
+      </div>
+
+      <h2>Can’t AI data centers be … better?</h2>
+
+      <p>
+        Yes, they can. However, that would mean less computing resources, lower
+        user limits for users, higher prices for subscriptions, and worst of
+        all, you might want to take a seat for this.
+      </p>
+
+      <p class="standalone">Lower Profits.</p>
+
+      <p>
+        The competition of getting ahead in the AI race has only just started,
+        and Anthropic-Amazon’s new facility in Carlisle already draws 1037 MW of
+        power. In, “Myths vs. Reality: Data Centers and Water Usage,” Florida
+        Water &amp; Pollution Control Operators Association wrote that a
+        majority data centers use open-loop water cooling. What that means is
+        that water is not reused, as soon as it cools the systems it is
+        evaporated. This process is highly efficient. Unfortunately, the amount
+        of water it consumes is not. As per the same report, a data center can
+        use up to 5 million gallons of water per day. That is enough to fill 2
+        Olympic swimming pools. The report also mentions that the water is
+        usually sourced from nearby rivers, feeding directly off the local
+        ecosystem and households.
+      </p>
+
+      <p class="standalone">Note to the reader</p>
+
+      <p>
+        This is supposed to be a website. I couldn't figure out an effiecient
+        way to post it on canvas. The final submission will be a url that works,
+        sorry for the inconvenience. This website does lack a conclusion, a part
+        of the body, and a few other things. I will be adding those in the final
+        submission.
+      </p>
+    </article>
+    <footer>Open Form Project</footer>
+  </body>
+</html>
